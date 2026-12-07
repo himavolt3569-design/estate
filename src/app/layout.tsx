@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin()),
   title: { default: 'HamroKotha | Find your place', template: '%s | HamroKotha' },
   description: 'Browse, measure, and manage properties and land in Nepal on HamroKotha.',
+  icons: { icon: '/merokotha.png', apple: '/merokotha.png' },
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',

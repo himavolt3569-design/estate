@@ -47,28 +47,16 @@ export function Seal({
   );
 }
 
-/**
- * The parcel glyph.
- *
- * One ropani divides into four aana, and each aana divides again. The mark is
- * that subdivision held at two levels, with a single cell filled: a plot,
- * measured. It is the logo and the structural motif of the whole interface.
- */
-export function ParcelMark({ className, size = 22 }: { className?: string; size?: number }) {
+export function BrandImage({ className, size = 34 }: { className?: string; size?: number }) {
   return (
-    <svg
+    <img
+      src="/merokotha.png"
+      alt=""
       width={size}
       height={size}
-      viewBox="0 0 24 24"
-      fill="none"
       aria-hidden
-      className={cn('text-royal-700', className)}
-    >
-      <rect x="1.5" y="1.5" width="21" height="21" stroke="currentColor" strokeWidth="1.4" />
-      <path d="M12 1.5v21M1.5 12h21" stroke="currentColor" strokeWidth="1" />
-      <path d="M6.75 1.5v10.5M1.5 6.75h10.5" stroke="currentColor" strokeWidth="0.5" opacity="0.55" />
-      <rect x="12" y="12" width="10.5" height="10.5" fill="currentColor" opacity="0.14" />
-    </svg>
+      className={cn('shrink-0 object-contain', className)}
+    />
   );
 }
 
@@ -85,7 +73,7 @@ export function Wordmark({
 }) {
   return (
     <span className={cn('inline-flex items-center gap-2.5', className)}>
-      <ParcelMark className={tone === 'light' ? 'text-white' : 'text-royal-700'} />
+      <BrandImage />
       <span className="inline-flex items-baseline gap-2">
         <span
           className={cn(

@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 import { Heart, Home, LogOut, MapPin, Megaphone, MessageSquare, Plus, ShieldCheck, UserRound } from 'lucide-react';
 import { arrayUnion, doc, updateDoc } from 'firebase/firestore';
 import { toast } from 'sonner';
-import { ParcelMark } from '@/components/brand/Seal';
+import { BrandImage } from '@/components/brand/Seal';
 import { LanguageSwitcher } from '@/components/layout/LanguageSwitcher';
 import type { Locale } from '@/i18n/config';
 import { en } from '@/i18n/en';
@@ -26,7 +26,7 @@ const browseLinks = [
 function Brand({ light = false }: { light?: boolean }) {
   return (
     <span className="inline-flex items-center gap-2.5">
-      <ParcelMark className={light ? 'text-white' : 'text-royal-700'} />
+      <BrandImage />
       <span className={`text-[1.0625rem] font-semibold leading-none tracking-[-0.035em] ${light ? 'text-white' : 'text-ink-900'}`}>
         HamroKotha
       </span>
